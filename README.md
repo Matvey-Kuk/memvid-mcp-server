@@ -25,7 +25,7 @@ python server.py
 With a custom port:
 
 ```bash
-PORT=3002 npm run dev
+PORT=3002 python server.py
 ```
 
 ## Connect a Client
