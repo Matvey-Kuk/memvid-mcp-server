@@ -30,11 +30,11 @@ PORT=3002 npm run dev
 
 ## Connect a Client
 
-You can connect a client to your Streamable HTTP MCP Server once it's running. Configure per the client's configuration. There is the [mcp-config.json](/mcp-config.json) that has an example configuration that looks like this:
+You can connect a client to your MCP Server once it's running. Configure per the client's configuration. There is the [mcp-config.json](/mcp-config.json) that has an example configuration that looks like this:
 ```json
 {
   "mcpServers": {
-    "streamable-mcp-server": {
+    "memvid": {
       "type": "streamable-http",
       "url": "http://localhost:3000"
     }
