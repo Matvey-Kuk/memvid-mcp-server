@@ -5,7 +5,7 @@ from memvid import MemvidEncoder, MemvidChat, MemvidRetriever
 PORT = os.getenv("PORT", "3000")
 
 # Create an MCP server
-mcp = FastMCP("Demo", port=PORT, debug=True, log_level="DEBUG")
+mcp = FastMCP("memvid", port=PORT, debug=True, log_level="DEBUG")
 
 video = "memory.mp4"
 index = "memory_index.json"
