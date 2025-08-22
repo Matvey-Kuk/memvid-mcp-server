@@ -1,5 +1,6 @@
 # memvid-mcp-server
 
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/ferrants/memvid-mcp-server)](https://archestra.ai/mcp-catalog/ferrants__memvid-mcp-server)
 
 A Streamable-HTTP MCP Server that uses [memvid](https://github.com/Olow304/memvid) to encode text data into videos that can be quickly looked up with semantic search.
 
